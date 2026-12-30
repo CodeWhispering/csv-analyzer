@@ -2,7 +2,7 @@
 
 # Lupa — analisador de CSV
 
-[![Testes](https://github.com/NullVulp/csv-analyzer/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/csv-analyzer/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/csv-analyzer/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/csv-analyzer/actions/workflows/testes.yml)
 
 Raio-x de um arquivo CSV antes de importar no sistema, mandar para o cliente ou montar um relatório. A Lupa mostra o **perfil de cada coluna** e lista **cada problema de qualidade com a linha do arquivo** onde ele aparece.
 

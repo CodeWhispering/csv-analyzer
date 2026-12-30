@@ -4,7 +4,7 @@
   "description": "Lupa: raio-x de um CSV — tipo e perfil de cada coluna, distribuição, valores mais comuns e problemas de qualidade com a linha do arquivo (CPF/CNPJ com dígito errado, e-mail inválido, duplicados, 'SP' e 'sp', espaços, datas impossíveis, valores fora do comum). Painel no navegador e linha de comando para barrar arquivos ruins antes de importar.",
   "type": "module",
   "private": true,
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "bin": {
     "lupa": "bin/lupa.js"
