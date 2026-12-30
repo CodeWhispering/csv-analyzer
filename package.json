@@ -1,0 +1,33 @@
+{
+  "name": "csv-analyzer",
+  "version": "1.0.0",
+  "description": "Lupa: raio-x de um CSV — tipo e perfil de cada coluna, distribuição, valores mais comuns e problemas de qualidade com a linha do arquivo (CPF/CNPJ com dígito errado, e-mail inválido, duplicados, 'SP' e 'sp', espaços, datas impossíveis, valores fora do comum). Painel no navegador e linha de comando para barrar arquivos ruins antes de importar.",
+  "type": "module",
+  "private": true,
+  "author": "NullVulp",
+  "license": "MIT",
+  "bin": {
+    "lupa": "bin/lupa.js"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lupa": "node bin/lupa.js",
+    "exemplo": "node scripts/gerar-exemplo.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/albert-sans": "^5.3.1",
+    "@fontsource/red-hat-mono": "^5.3.1"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

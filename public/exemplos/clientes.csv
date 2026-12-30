@@ -1,0 +1,422 @@
+﻿Código;Nome;CPF;E-mail;Telefone;Cidade;UF;CEP;Data de cadastro;Limite de crédito;Status
+1001;Sofia Vieira;702.279.584-38;sofia.vieira1@exemplo.com.br;(19) 99418-7039;Piracicaba;SP;13460-101;18/05/2025;7.800,00;Ativo
+1002;Otávio Ferreira;974.571.173-00;otavio.ferreira2@exemplo.com.br;(41) 98325-6667;Curitiba;PR;80048-452;21/06/2025;1.100,00;Ativo
+1003;Otávio Ribeiro;880.435.925-00;otavio.ribeiro3@exemplo.com.br;(31) 96144-7936;Belo Horizonte;MG;30122-444;22/02/2024;7.300,00;Ativo
+1004;Rafael Lima;941.407.706-51;rafael.lima4@exemplo.com.br;(41) 96972-1799;Curitiba;PR;80090-340;15/11/2025;2.100,00;Ativo
+1005;Lucas Martins;216.352.410-81;lucas.martins5@exemplo.com.br;(19) 99742-6489;Piracicaba;SP;13455-622;05/10/2025;7.300,00;Ativo
+1006;Vitória Cardoso;425.420.870-75;vitoria.cardoso6@exemplo.com.br;(31) 91437-9013;Belo Horizonte;MG;30120-435;20/11/2025;2.000,00;Ativo
+1007;Larissa Almeida;329.120.253-89;larissa.almeida7@exemplo.com.br;(19) 96482-7403;Campinas;SP;13042-106;08/07/2025;7.500,00;Ativo
+1008;Vitória Gomes;800.057.382-29;vitoria.gomes8@exemplo.com.br;(31) 92915-7481;Belo Horizonte;MG;30121-551;03/01/2024;4.300,00;Ativo
+1009;Larissa Almeida;570.128.664-97;larissa.almeida9@exemplo.com.br;(11) 91117-6980;São Paulo;SP;01042-712;11/11/2024;6.400,00;Ativo
+1010;Natália Cardoso;810.906.078-14;natalia.cardoso10@exemplo.com.br;(41) 97783-9816;Curitiba;PR;80028-303;27/03/2025;3.700,00;Ativo
+1011;Ana Dias;574.215.580-80;ana.dias11@exemplo.com.br;(19) 96677-2547;Piracicaba;SP;13497-374;17/08/2025;6.000,00;Ativo
+1012;Bruno Almeida;329.939.888-16;bruno.almeida12@exemplo.com.br;(19) 96747-5482;Piracicaba;SP;13462-309;11/01/2024;7.700,00;Inativo
+1013;Gabriela Ferreira;663.580.095-68;gabriela.ferreira13@exemplo.com.br;(19) 95237-8212;Piracicaba;SP;13445-546;25/11/2025;7.400,00;Ativo
+1014;Marcos Martins;056.795.504-40;marcos.martins14@exemplo.com.br;(19) 98962-3216;Piracicaba;SP;13481-158;18/03/2024;5.200,00;Ativo
+1015;Gabriela Barbosa;071.239.069-34;gabriela.barbosa15@exemplo.com.br;(31) 97430-5686;Belo Horizonte;MG;30138-359;13/10/2024;4.900,00;Inativo
+1016;Rafael Barbosa;409.780.973-35;rafael.barbosa16@exemplo.com.br;(41) 95342-3631;Curitiba;PR;80019-239;04/07/2024;4.900,00;Ativo
+1017;Larissa Teixeira;949.390.111-43;larissa.teixeira17@exemplo.com.br;(19) 95860-9098;Piracicaba;SP;13493-531;22/09/2024;1.800,00;Ativo
+1018;Diego Ribeiro;564.319.150-46;diego.ribeiro18@exemplo.com.br;(41) 98853-9520;Curitiba;PR;80093-368;23/11/2025;5.200,00;Ativo
+1019;Larissa Santos;444.001.232-94;larissa.santos19@exemplo.com.br;(21) 99471-1790;Rio de Janeiro;RJ;20026-954;22/12/2024;2.400,00;Ativo
+1020;João Oliveira;053.775.867-43;joao.oliveira20@exemplo.com.br;(19) 98084-9076;Piracicaba;SP;13433-246;22/04/2024;2.700,00;Inativo
+1021;Rafael Barbosa;552.514.660-64;rafael.barbosa21@exemplo.com.br;(19) 99660-7823;Piracicaba;SP;13452-589;11/02/2025;7.300,00;Ativo
+1022;Marcos Pereira;775.664.243-00;marcos.pereira22@exemplo.com.br;(19) 92784-5479;Piracicaba;SP;13433-382;19/12/2024;4.000,00;Ativo
+1023;Henrique Cardoso;831.546.323-36;henrique.cardoso23@exemplo.com.br;(19) 92943-4012;Piracicaba;SP;13475-965;10/09/2025;1.600,00;Ativo
+1024;Lucas Nogueira;185.734.204-64;lucas.nogueira24@exemplo.com.br;(21) 93318-7365;Rio de Janeiro;RJ;20021-147;05/01/2024;5.700,00;Ativo
+1025;Isabela Martins;559.873.846-56;isabela.martins25@exemplo.com.br;(21) 98600-5683;Rio de Janeiro;RJ;20064-616;23/09/2024;3.600,00;Ativo
+1026;Sofia Cardoso;919.897.904-37;sofia.cardoso26@exemplo.com.br;(21) 91176-5172;Rio de Janeiro;RJ;20021-406;06/02/2025;700,00;Ativo
+1027;Felipe Teixeira;625.020.302-85;felipe.teixeira27@exemplo.com.br;(19) 97467-3601;Piracicaba;SP;13423-618;28/07/2025;7.500,00;Ativo
+1028;Eduarda Cardoso;575.307.852-49;eduarda.cardoso28@exemplo.com.br;(19) 94986-3538;Campinas;SP;13086-901;17/11/2024;4.300,00;Ativo
+1029;Diego Martins;190.329.459-20;diego.martins29@exemplo.com.br;(19) 93371-9751;Limeira;SP;13467-629;21/07/2025;6.700,00;Ativo
+1030;João Barbosa;003.649.571-90;joao.barbosa30@exemplo.com.br;(19) 97704-8438;Campinas;SP;13022-833;19/05/2024;2.100,00;Ativo
+1031;Ana Ferreira;142.384.749-02;ana.ferreira31@exemplo.com.br;(21) 95875-6166;Rio de Janeiro;RJ;20084-874;24/04/2024;2.800,00;Ativo
+1032;Rafael Santos;259.217.494-00;rafael.santos32@exemplo.com.br;(19) 3421;Piracicaba;SP;13463-746;06/01/2025;5.800,00;Ativo
+1033;Marcos Cardoso;080.352.065-40;marcos.cardoso33@exemplo.com.br;(19) 92039-2859;Piracicaba;SP;13459-868;18/09/2025;1.100,00;Ativo
+1034;Carla Vieira;980.766.327-06;carla.vieira34@exemplo.com.br;(19) 95867-6715;Limeira;SP;13435-947;18/02/2024;5.800,00;Ativo
+1035;Otávio Nogueira;399.568.815-20;otavio.nogueira35@exemplo.com.br;(19) 97802-6614;Piracicaba;SP;13425-438;28/10/2024;5.800,00;Ativo
+1036;Gabriela Martins;149.130.711-06;gabriela.martins36@exemplo.com.br;(11) 96160-3748;São Paulo;SP;01012-847;23/01/2024;3.900,00;Ativo
+1037;Gabriela Martins;328.733.801-36;gabriela.martins37@exemplo.com.br;(19) 95845-9184;Piracicaba;SP;13452-306;11/05/2024;7.400,00;Ativo
+1038;Natália Nogueira;809.840.035-25;natalia.nogueira38@exemplo.com.br;(19) 91777-9926;Piracicaba;SP;13473-458;09/03/2025;5.100,00;Ativo
+1039;Thiago Almeida;014.488.774-66;thiago.almeida39@exemplo.com.br;(31) 96675-9672;Belo Horizonte;MG;30132-567;19/01/2024;4.100,00;Inativo
+1040;Sofia Martins;714.934.641-32;sofia.martins40@exemplo.com.br;(19) 99164-4300;Piracicaba;SP;13475-197;31/10/2025;1.500,00;Ativo
+1041;Henrique Oliveira;944.389.414-90;henrique.oliveira41@exemplo.com.br;(11) 93919-8520;São Paulo;SP;01096-594;13/01/2024;1.500,00;Ativo
+1042;Natália Lima;946.356.968-55;natalia.lima42@exemplo.com.br;(11) 99076-1098;São Paulo;SP;01098-258;28/02/2025;8.000,00;Ativo
+1043;Eduarda Pereira;580.037.656-50;eduarda.pereira43@exemplo.com.br;(19) 94888-2074;Piracicaba;SP;13435-836;18/04/2025;1.700,00;Ativo
+1044;Thiago Cardoso;102.569.165-27;thiago.cardoso44@exemplo.com.br;(21) 96947-9406;Rio de Janeiro;RJ;20053-247;02/07/2024;900,00;Ativo
+1045;Ana Ribeiro;460.792.687-60;ana.ribeiro45@exemplo.com.br;(19) 99153-7722;Piracicaba;SP;13462-845;12/07/2024;7.200,00;Ativo
+1046;Gabriela Oliveira;301.886.190-62;gabriela.oliveira46@exemplo.com.br;(19) 99790-8823;Piracicaba;SP;13492-811;27/08/2025;3.100,00;Ativo
+1047;Bruno Ribeiro;439.252.596-19;bruno.ribeiro47@exemplo.com.br;(19) 98711-2958;Campinas;SP;13014-131;28/09/2024;4.300,00;Ativo
+1048;Vitória Martins;236.711.512-50;vitoria.martins48@exemplo.com.br;(19) 92346-4810;Piracicaba;SP;13451-710;04/01/2025;5.900,00;Inativo
+1049;Felipe Barbosa;888.405.636-52;felipe.barbosa49@exemplo.com.br;(19) 98867-7645;Limeira;SP;13472-121;05/11/2024;4.000,00;Ativo
+1050;Otávio Oliveira;048.272.424-29;otavio.oliveira50@exemplo.com.br;(19) 96050-3770;Piracicaba;SP;13478-972;12/11/2024;600,00;Ativo
+1051;Larissa Nogueira;811.959.323-59;larissa.nogueira51@exemplo.com.br;(19) 97746-4903;Piracicaba;SP;13427-495;13/02/2025;4.900,00;Ativo
+1052;Isabela Barbosa;679.645.999-76;isabela.barbosa52@exemplo.com.br;(19) 92035-6272;Campinas;SP;13076-160;29/03/2025;500,00;Ativo
+1053;Carla Barbosa;306.165.949-84;carla.barbosa53@exemplo.com.br;(19) 99688-6000;Piracicaba;SP;13495-910;05/05/2025;500,00;Ativo
+1054;Bruno Vieira;994.972.920-31;bruno.vieira54@exemplo.com.br;(19) 92369-2176;Limeira;SP;13423-350;28/05/2025;5.600,00;Ativo
+1055;Otávio Ferreira;291.999.136-15;otavio.ferreira55@exemplo.com.br;(19) 93067-5720;Campinas;SP;13016-409;31/10/2025;4.100,00;Inativo
+1056;Henrique Lima;360.406.107-51;henrique.lima56@exemplo.com.br;(19) 92004-7105;Piracicaba;SP;13498-907;17/06/2024;2.500,00;Ativo
+1057;Paula Lima;672.706.793-71;paula.lima57@exemplo.com.br;(19) 97300-8338;Campinas;SP;13088-488;26/12/2024;7.600,00;Ativo
+1058;Paula Almeida;111.111.111-11;paula.almeida58@exemplo.com.br;(19) 98352-9510;Piracicaba;SP;13483-153;24/01/2025;2.000,00;Ativo
+1059;Gabriela Santos;960.852.071-15;gabriela.santos59@exemplo.com.br;(21) 98009-8245;Rio de Janeiro;RJ;20069-646;03/07/2025;6.100,00;Ativo
+1060;Natália Nogueira;085.001.342-91;natalia.nogueira60@exemplo.com.br;(21) 93635-9625;Rio de Janeiro;RJ;20029-428;21/01/2024;1.700,00;Ativo
+1061;Felipe Oliveira;034.936.587-37;felipe.oliveira61@exemplo.com.br;(41) 95936-1778;Curitiba;PR;80040-873;30/09/2025;5.200,00;Ativo
+1062;Gabriela Pereira;628.307.156-24;gabriela.pereira62@exemplo.com.br;(41) 92622-8867;Curitiba;PR;80099-608;04/05/2025;2.700,00;Ativo
+1063;Larissa Teixeira;082.476.637-75;larissa.teixeira63@exemplo.com.br;(19) 91449-8305;Limeira;SP;13439-853;07/08/2025;5.500,00;Inativo
+1064;Rafael Ferreira;566.120.075-75;rafael.ferreira64@exemplo.com.br;(19) 93103-6594;Limeira;SP;13424-837;18/01/2024;4.300,00;Ativo
+1065;Rafael Ribeiro;070.778.423-98;rafael.ribeiro65@exemplo.com.br;(19) 93393-4276;Piracicaba;SP;13419-572;17/01/2025;6.100,00;Ativo
+1066;Ana Nogueira;679.533.746-41;ana.nogueira66@exemplo.com.br;(31) 95220-3179;Belo Horizonte;MG;30156-659;19/06/2024;1.800,00;Ativo
+1067;Eduarda Lima;514.678.288-15;eduarda.lima67@exemplo.com.br;(19) 94553-5128;Piracicaba;SP;13447-925;20/02/2025;500,00;Ativo
+1068;Otávio Cardoso;703.417.979-44;otavio.cardoso68@exemplo.com.br;(19) 92220-7227;Piracicaba;SP;13489-617;12/11/2024;6.200,00;Ativo
+1069;Gabriela Pereira;889.001.985-99;gabriela.pereira69@exemplo.com.br;(19) 97519-7065;Piracicaba;SP;13486-769;06/07/2025;3.300,00;Ativo
+1070;Felipe Gomes;123.344.851-01;felipe.gomes70@exemplo.com.br;(19) 95766-9177;Piracicaba;SP;13421-328;31/10/2025;4.800,00;Ativo
+1071;Bruno Martins;160.435.281-77;bruno.martins71@exemplo.com.br;(31) 99507-3304;Belo Horizonte;MG;30139-252;16/11/2024;4.900,00;Ativo
+1072;Ana Martins;006.293.178-44;ana.martins72@exemplo.com.br;(19) 95744-1951;Piracicaba;SP;13458-542;16/01/2024;3.700,00;Ativo
+1073;Ana Gomes;202.071.538-41;ana.gomes73@exemplo.com.br;(19) 92188-2413;Piracicaba;SP;13430-525;20/09/2024;7.900,00;Ativo
+1074;Vitória Barbosa;307.056.772-06;vitoria.barbosa74@exemplo.com.br;(19) 95201-6618;Piracicaba;SP;13416-819;21/09/2025;4.100,00;Ativo
+1075;Eduarda Martins;424.154.164-01;eduarda.martins75@exemplo.com.br;(21) 99927-5636;Rio de Janeiro;RJ;20071-860;06/05/2025;1.400,00;Ativo
+1076;Bruno Nogueira;030.829.320-70;bruno.nogueira76@exemplo.com.br;(19) 99830-7715;Campinas;SP;13057-920;01/05/2024;4.000,00;Ativo
+1077;Otávio Lima;647.542.176-67;otavio.lima77@exemplo.com.br;(21) 94408-2099;Rio de Janeiro;RJ;20026-879;01/04/2025;5.700,00;Ativo
+1078;Diego Vieira;284.611.026-30;diego.vieira78@exemplo.com.br;(19) 98604-4228;Sao Paulo;SP;13456-671;25/04/2025;3.900,00;Ativo
+1079;Felipe Cardoso;077.156.093-15;felipe.cardoso79@exemplo.com.br;(19) 98147-1809;Piracicaba;SP;13465-565;23/12/2024;3.200,00;Ativo
+1080;Natália Santos;427.669.580-53;natalia.santos80@exemplo.com.br;(19) 96235-5774;Piracicaba;SP;13433-986;17/12/2024;2.700,00;Ativo
+1081;Thiago Ribeiro;577.341.158-02;thiago.ribeiro81@exemplo.com.br;(19) 92299-4184;Piracicaba;SP;13477-485;19/03/2024;2.400,00;Ativo
+1082;Natália Ferreira;023.031.963-70;natalia.ferreira82@exemplo.com.br;(19) 93789-5104;Piracicaba;SP;13435-875;20/12/2024;7.800,00;Ativo
+1083;Eduarda Ferreira;142.154.483-01;eduarda.ferreira83@exemplo.com.br;(19) 98429-7213;Limeira;SP;13438-345;08/09/2025;1.000,00;Ativo
+1084;Lucas Cardoso;401.613.114-66;lucas.cardoso84@exemplo.com.br;(19) 92130-8761;Piracicaba;SP;13415-647;11/11/2025;4.500,00;Ativo
+1085;João Nogueira;663.264.453-88;joao.nogueira85@exemplo.com.br;(19) 94244-5871;Limeira;SP;13459-968;27/02/2024;600,00;Ativo
+1086;Bruno Teixeira;101.694.893-02;bruno.teixeira86@exemplo.com.br;(19) 99024-8241;Limeira;SP;13498-434;16/06/2024;7.200,00;Ativo
+1087;Natália Pereira;990.316.960-48;natalia.pereira87@exemplo.com.br;(19) 95752-1363;Campinas;SP;13025-512;06/05/2024;5.600,00;Ativo
+1088;Rafael Oliveira;418.158.615-41;rafael.oliveira88@exemplo.com.br;(19) 91232-2352;Limeira;SP;13447-648;23/08/2024;4.700,00;Ativo
+1089;Eduarda Pereira;642.137.366-60;joao.lima@exemplo;(19) 91965-2541;Piracicaba;SP;13410-692;26/10/2024;7.900,00;Ativo
+1090;Thiago Almeida;903.338.910-07;thiago.almeida90@exemplo.com.br;(41) 99342-6072;Curitiba;PR;80066-929;15/07/2025;1.100,00;Ativo
+1091;Rafael Gomes;748.920.647-26;rafael.gomes91@exemplo.com.br;(19) 98589-9646;Piracicaba;SP;13441-569;20/06/2024;1.700,00;Ativo
+1092;Henrique Pereira;241.288.593-11;henrique.pereira92@exemplo.com.br;(11) 93678-8075;São Paulo;SP;01029-766;02/08/2024;4.500,00;Ativo
+1093;Thiago Cardoso;567.092.213-18;thiago.cardoso93@exemplo.com.br;(19) 97162-8079;Piracicaba;SP;13453-341;17/07/2024;6.000,00;Ativo
+1094;Ana Oliveira;686.047.963-98;ana.oliveira94@exemplo.com.br;(19) 95507-2519;Piracicaba;SP;13442-955;01/04/2024;7.300,00;Ativo
+1095;Ana Martins;827.201.204-99;ana.martins95@exemplo.com.br;(19) 91992-7413;Piracicaba;SP;13458-726;01/10/2024;5.300,00;Ativo
+1096;Bruno Santos;974.228.985-93;bruno.santos96@exemplo.com.br;(21) 91121-5270;Piracicaba ;RJ;20094-750;13/01/2024;800,00;Ativo
+1097; Larissa Vieira;016.434.792-53;larissa.vieira97@exemplo.com.br;(19) 99487-2967;Piracicaba;SP;13414-269;02/10/2025;700,00;Ativo
+1098;Lucas Nogueira;060.009.085-04;lucas.nogueira98@exemplo.com.br;(19) 99606-1411;Limeira;SP;13430-529;12/08/2025;5.800,00;Ativo
+1099;Diego Dias;852.714.537-58;diego.dias99@exemplo.com.br;(19) 92263-5593;Limeira;SP;13438-137;18/08/2025;7.900,00;Ativo
+1100;Ana Ribeiro;221.373.520-44;ana.ribeiro100@exemplo.com.br;(19) 99616-7786;Piracicaba;SP;13410-578;11/04/2025;4.200,00;Ativo
+1101;Marcos Santos;236.331.259-73;marcos.santos101@exemplo.com.br;(19) 96667-2528;Limeira;SP;13472-510;19/04/2025;7.700,00;Ativo
+1102;Bruno Ribeiro;472.276.670-30;bruno.ribeiro102@exemplo.com.br;(19) 98188-1698;Piracicaba;SP;13434-334;30/03/2025;6.800,00;Ativo
+1103;Vitória Almeida;607.537.520-18;vitoria.almeida103@exemplo.com.br;(19) 92550-1469;Piracicaba;SP;13465-493;24/02/2025;5.900,00;Ativo
+1104;Lucas Vieira;556.468.037-56;lucas.vieira104@exemplo.com.br;(19) 95870-5786;Piracicaba;SP;13452-583;28/10/2024;5.500,00;Ativo
+1105;Lucas Dias;414.169.820-27;lucas.dias105@exemplo.com.br;(19) 99547-4470;Piracicaba;SP;13467-831;11/06/2024;2.300,00;Ativo
+1106;João Pereira;806.091.941-51;joao.pereira106@exemplo.com.br;(19) 93614-4326;Piracicaba;SP;13479-440;27/06/2025;800,00;Ativo
+1107;Gabriela Cardoso;965.799.566-31;gabriela.cardoso107@exemplo.com.br;(31) 99221-9923;Belo Horizonte;MG;30147-797;24/06/2024;1.700,00;Inativo
+1108;Sofia Pereira;749.471.197-05;sofia.pereira108@exemplo.com.br;(19) 97186-6197;Piracicaba;SP;13413-842;02/04/2025;5.100,00;Ativo
+1109;Carla Ribeiro;181.555.822-99;carla.ribeiro109@exemplo.com.br;(19) 98548-3097;Piracicaba;SP;13423-856;14/11/2025;1.800,00;Ativo
+1110;Otávio Ribeiro;757.237.988-55;otavio.ribeiro110@exemplo.com.br;(19) 97856-9017;Piracicaba;SP;13458-848;05/04/2024;5.000,00;Ativo
+1111;Paula Ferreira;097.988.038-68;paula.ferreira111@exemplo.com.br;(19) 97957-8121;Piracicaba;SP;13461-777;14/06/2025;7.200,00;Ativo
+1112;João Ribeiro;707.284.208-05;joao.ribeiro112@exemplo.com.br;(31) 95935-6053;Belo Horizonte;MG;30171-657;30/08/2025;1.300,00;Ativo
+1113;Diego Ribeiro;927.261.750-23;diego.ribeiro113@exemplo.com.br;(19) 91279-5467;Piracicaba;SP;13432-235;27/07/2025;2.600,00;Ativo
+1114;Carla Barbosa;067.664.720-06;carla.barbosa114@exemplo.com.br;(11) 91453-9703;São Paulo;SP;01079-831;01/07/2025;600,00;Ativo
+1115;Diego Ferreira;411.329.800-97;diego.ferreira115@exemplo.com.br;(19) 97805-4710;Campinas;SP;13056-934;21/08/2025;1.700,00;Ativo
+1116;Natália Dias;091.765.561-31;natalia.dias116@exemplo.com.br;(19) 91388-2916;Piracicaba;SP;13461-666;20/03/2024;5.500,00;Ativo
+1117;Isabela Oliveira;389.776.780-56;isabela.oliveira117@exemplo.com.br;(31) 92371-1887;Belo Horizonte;MG;30146-556;19/01/2024;1.500,00;Ativo
+1118;João Dias;164.189.760-02;joao.dias118@exemplo.com.br;(41) 99655-2420;Curitiba;PR;80070-584;25/11/2025;6.900,00;Ativo
+1119;Marcos Cardoso;597.483.307-45;marcos.cardoso119@exemplo.com.br;(31) 93415-4807;Belo Horizonte;MG;30149-964;07/09/2024;600,00;Ativo
+1120;Isabela Pereira;158.402.602-23;isabela.pereira120@exemplo.com.br;(19) 95933-4665;Limeira;SP;13415-549;18/02/2024;500,00;Ativo
+1121;Diego Barbosa;654.748.587-01;diego.barbosa121@exemplo.com.br;(19) 98915-5874;Limeira;SP;13415-969;15/11/2024;4.200,00;Ativo
+1122;Sofia Vieira;547.775.339-05;sofia.vieira122@exemplo.com.br;(31) 93663-2455;Belo Horizonte;MG;30172-998;08/02/2024;5.000,00;Ativo
+1123;Paula Nogueira;565.971.605-92;paula.nogueira123@exemplo.com.br;(41) 92316-8927;Curitiba;PR;80071-693;02/11/2024;6.900,00;Ativo
+1124;Marcos Ribeiro;040.180.573-50;marcos.ribeiro124@exemplo.com.br;(41) 91840-9341;Curitiba;PR;80081-746;25/03/2025;3.800,00;Ativo
+1125;Henrique Vieira;491.483.432-42;henrique.vieira125@exemplo.com.br;(19) 97048-1059;Piracicaba;SP;13454-964;25/09/2024;7.500,00;Ativo
+1126;Rafael Oliveira;337.278.238-01;rafael.oliveira126@exemplo.com.br;(19) 93088-7990;Limeira;SP;13488-278;09/11/2025;1.700,00;Ativo
+1127;Larissa Martins;278.718.819-22;larissa.martins127@exemplo.com.br;(19) 93918-4340;Piracicaba;SP;13454-879;29/07/2025;3.400,00;Ativo
+1128;Larissa Lima;861.933.101-93;larissa.lima128@exemplo.com.br;(19) 95788-8769;Piracicaba;SP;13439-130;20/01/2024;900,00;Ativo
+1129;Lucas Oliveira;039.689.626-05;lucas.oliveira129@exemplo.com.br;(19) 94077-8651;Piracicaba;SP;13441-726;12/05/2024;700,00;Inativo
+1130;Vitória Santos;810.657.450-44;vitoria.santos130@exemplo.com.br;(21) 95029-8266;Rio de Janeiro;RJ;20013-967;16/11/2024;4.800,00;Inativo
+1131;Vitória Nogueira;653.967.473-23;vitoria.nogueira131@exemplo.com.br;(11) 94453-4558;São Paulo;SP;01023-758;18/11/2025;3.400,00;Ativo
+1132;João Teixeira;281.320.522-26;joao.teixeira132@exemplo.com.br;(11) 93855-2773;São Paulo;SP;01032-343;16/08/2024;7.600,00;Ativo
+1133;João Santos;379.083.118-22;joao.santos133@exemplo.com.br;(21) 91137-1565;Rio de Janeiro;RJ;20091-780;21/03/2024;1.600,00;Ativo
+1134;Bruno Martins;642.993.878-64;bruno.martins134@exemplo.com.br;(19) 91941-4265;Piracicaba;SP;13443-960;07/03/2024;8.000,00;Ativo
+1135;João Cardoso;263.693.346-85;joao.cardoso135@exemplo.com.br;(31) 95056-5160;Belo Horizonte;MG;30199-582;12/04/2024;5.700,00;Ativo
+1136;Otávio Ferreira;400.600.239-45;otavio.ferreira136@exemplo.com.br;(19) 99393-9597;Campinas;SP;13095-453;01/05/2024;6.400,00;Ativo
+1137;Bruno Almeida;888.542.688-36;bruno.almeida137@exemplo.com.br;(19) 97663-8865;Piracicaba;SP;13418-589;02/09/2025;7.200,00;Inativo
+1138;Felipe Ferreira;629.967.920-41;felipe.ferreira138@exemplo.com.br;(31) 99184-4751;Belo Horizonte;MG;30181-169;24/09/2024;4.100,00;Ativo
+1139;João Nogueira;465.284.869-21;joao.nogueira139@exemplo.com.br;(19) 95701-7720;Piracicaba;SP;13410-769;11/04/2025;2.600,00;Ativo
+1140;Marcos Pereira;306.543.637-06;marcos.pereira140@exemplo.com.br;(21) 95506-8357;Rio de Janeiro;RJ;20012-728;11/03/2024;4.900,00;Ativo
+1141;Carla Almeida;456.801.662-24;contato exemplo.com.br;(19) 92601-2501;Campinas;SP;13041-958;28/03/2025;3.500,00;Ativo
+1142;Thiago Martins;240.936.785-29;thiago.martins142@exemplo.com.br;(19) 96701-9617;Limeira;SP;13430-752;21/10/2024;2.600,00;Ativo
+1143;João Pereira;382.692.591-28;joao.pereira143@exemplo.com.br;(19) 94348-4306;Piracicaba;SP;13461-880;15/04/2025;7.300,00;Ativo
+1144;João Pereira;335.832.505-91;joao.pereira144@exemplo.com.br;(19) 95183-3016;Piracicaba;SP;13483-712;14/07/2025;2.500,00;Ativo
+1145;Carla Lima;942.905.312-45;carla.lima145@exemplo.com.br;(19) 92423-3917;Piracicaba;SP;13423-857;31/05/2024;3.800,00;Ativo
+1146;Carla Nogueira;867.263.562-00;carla.nogueira146@exemplo.com.br;(19) 99951-4390;Piracicaba;SP;13485-701;03/11/2025;6.500,00;Ativo
+1147;Felipe Barbosa;299.568.366-48;felipe.barbosa147@exemplo.com.br;(19) 95567-5584;Piracicaba;SP;13433-606;11/07/2025;2.800,00;Ativo
+1148;Felipe Oliveira;573.846.005-70;felipe.oliveira148@exemplo.com.br;(21) 92173-3133;Rio de Janeiro;RJ;20026-846;24/06/2024;2.100,00;Ativo
+1149;Natália Gomes;977.025.575-08;natalia.gomes149@exemplo.com.br;(19) 93090-1625;Piracicaba;SP;13493-822;26/08/2024;2.900,00;Ativo
+1150;Eduarda Oliveira;649.277.417-53;eduarda.oliveira150@exemplo.com.br;(19) 98594-7594;Piracicaba;SP;13469-232;17/12/2024;5.600,00;Inativo
+1151;Ana Barbosa;563.083.861-03;ana.barbosa151@exemplo.com.br;(19) 91954-6561;Piracicaba;SP;13465-346;31/02/2025;6.300,00;Ativo
+1152;Thiago Barbosa;400.758.394-31;thiago.barbosa152@exemplo.com.br;(19) 99721-4993;Piracicaba;SP;13475-457;15/03/2027;3.200,00;Inativo
+1153;Gabriela Gomes;776.016.215-45;gabriela.gomes153@exemplo.com.br;(19) 94671-7087;Piracicaba;SP;13457-138;17/07/2025;1.300,00;Inativo
+1154;Carla Teixeira;751.388.664-43;carla.teixeira154@exemplo.com.br;(41) 94158-8796;Curitiba;PR;80038-762;13/04/2024;6.600,00;Ativo
+1155;Isabela Almeida;619.033.850-08;isabela.almeida155@exemplo.com.br;(19) 95901-6845;Piracicaba;SP;13419-913;02/07/2024;2.400,00;Inativo
+1156;Diego Teixeira;360.510.311-11;diego.teixeira156@exemplo.com.br;(19) 92915-9834;Piracicaba;SP;13499-650;16/10/2024;7.700,00;Ativo
+1157;Carla Pereira;793.550.064-97;carla.pereira157@exemplo.com.br;(19) 91700-4795;Campinas;SP;13027-448;30/09/2025;4.000,00;Inativo
+1158;Isabela Almeida;421.551.548-36;isabela.almeida158@exemplo.com.br;(19) 94027-6644;Piracicaba;SP;13414-945;06/06/2025;1.700,00;Ativo
+1159;Natália Barbosa;902.548.330-55;natalia.barbosa159@exemplo.com.br;(19) 92038-8292;Piracicaba;SP;13441-439;18/01/2025;7.300,00;Ativo
+1160;Felipe Ribeiro;023.252.194-88;felipe.ribeiro160@exemplo.com.br;(19) 94876-2479;Limeira;SP;13483-514;24/07/2025;2.600,00;Inativo
+1161;Gabriela Almeida;905.775.323-59;gabriela.almeida161@exemplo.com.br;(19) 91385-8960;Limeira;SP;13442-198;09/12/2024;250.000,00;Ativo
+1162;Bruno Dias;425.131.578-26;bruno.dias162@exemplo.com.br;(31) 94536-1123;Belo Horizonte;MG;30157-944;27/07/2024;sem limite;Ativo
+1163;Sofia Vieira;529.995.537-57;sofia.vieira163@exemplo.com.br;(19) 94386-8048;Piracicaba;SP;13470-721;26/08/2024;1.900,00;Ativo
+1164;Paula Teixeira;868.554.114-01;paula.teixeira164@exemplo.com.br;(19) 98029-3098;Limeira;SP;13415-962;24/11/2024;1.800,00;Ativo
+1165;Rafael Martins;296.019.101-31;rafael.martins165@exemplo.com.br;(19) 96451-1049;Piracicaba;SP;13463-546;28/08/2025;5.500,00;Ativo
+1166;Diego Martins;376.865.383-89;diego.martins166@exemplo.com.br;(19) 94079-5087;Piracicaba;SP;13461-407;28/02/2024;2.600,00;Ativo
+1167;Isabela Oliveira;186.969.578-06;isabela.oliveira167@exemplo.com.br;(19) 95599-6008;Piracicaba;SP;13479-724;10/11/2025;1.200,00;Ativo
+1168;Otávio Dias;374.653.020-21;otavio.dias168@exemplo.com.br;(31) 98285-9653;Belo Horizonte;MG;30121-407;15/06/2024;3.000,00;Ativo
+1169;Ana Teixeira;692.235.425-70;ana.teixeira169@exemplo.com.br;(19) 97392-5496;Piracicaba;SP;13478-679;07/01/2024;900,00;Inativo
+1170;Bruno Oliveira;586.768.468-71;bruno.oliveira170@exemplo.com.br;(41) 94351-1274;Curitiba;PR;80068-113;08/08/2024;7.200,00;Ativo
+1171;Carla Almeida;385.467.709-05;;(19) 91729-6525;Piracicaba;SP;13453-754;26/03/2024;7.800,00;Inativo
+1172;Natália Dias;207.102.781-79;;(19) 94172-5771;Campinas;SP;13057-744;22/02/2025;1.000,00;Inativo
+1173;Felipe Pereira;155.589.832-72;felipe.pereira173@exemplo.com.br;;Limeira;SP;13469-231;28/10/2024;4.300,00;Ativo
+1174;Paula Martins;618.959.288-00;paula.martins174@exemplo.com.br;(19) 92882-5362;Limeira;SP;13465-235;21/02/2025;3.500,00;Ativo
+1175;Isabela Santos;979.634.405-07;isabela.santos175@exemplo.com.br;(19) 92038-7801;Campinas;SP;13075-264;20/09/2024;5.800,00;Ativo
+1176;Isabela Lima;838.977.174-84;isabela.lima176@exemplo.com.br;(11) 97536-2088;São Paulo;SP;01059-677;20/06/2025;1.200,00;Ativo
+1177;Bruno Nogueira;055.392.970-40;bruno.nogueira177@exemplo.com.br;(19) 99334-3858;Limeira;SP;13475-813;09/09/2024;7.200,00;Ativo
+1178;Rafael Vieira;104.002.858-60;rafael.vieira178@exemplo.com.br;(31) 97177-6138;Belo Horizonte;MG;30178-230;22/02/2025;3.000,00;Ativo
+1179;Ana Nogueira;516.835.552-87;ana.nogueira179@exemplo.com.br;(19) 99029-8520;Piracicaba;SP;13416-469;03/11/2025;7.200,00;Ativo
+1180;Sofia Ribeiro;812.995.872-40;sofia.ribeiro180@exemplo.com.br;(31) 98633-3513;Belo Horizonte;MG;30156-342;24/11/2025;1.800,00;Ativo
+1181;Vitória Ferreira;292.341.940-55;vitoria.ferreira181@exemplo.com.br;(19) 92986-6000;Piracicaba;SP;13499-985;31/01/2024;1.600,00;Ativo
+1182;Ana Teixeira;578.200.243-30;ana.teixeira182@exemplo.com.br;(19) 97625-7411;Piracicaba;SP;13436-941;26/06/2025;3.000,00;Ativo
+1183;Lucas Santos;040.679.936-92;lucas.santos183@exemplo.com.br;(19) 93030-9254;Campinas;SP;13093-882;11/05/2024;4.100,00;Inativo
+1184;Gabriela Gomes;119.187.159-20;gabriela.gomes184@exemplo.com.br;(19) 99920-2110;Piracicaba;SP;13415-343;20/05/2024;3.500,00;Inativo
+1185;Ana Pereira;985.781.646-01;ana.pereira185@exemplo.com.br;(31) 98105-5770;Belo Horizonte;MG;30154-288;19/02/2024;4.000,00;Ativo
+1186;Marcos Gomes;953.459.969-70;marcos.gomes186@exemplo.com.br;(19) 99664-2254;Piracicaba;SP;13470-516;07/08/2024;3.400,00;Inativo
+1187;Bruno Nogueira;450.855.207-26;bruno.nogueira187@exemplo.com.br;(19) 92767-4836;Piracicaba;SP;13457-367;22/03/2024;6.500,00;Ativo
+1188;Vitória Santos;651.336.584-86;vitoria.santos188@exemplo.com.br;(19) 94780-8145;Piracicaba;SP;13443-640;23/05/2025;6.000,00;Ativo
+1189;Natália Ribeiro;480.004.195-30;natalia.ribeiro189@exemplo.com.br;(41) 94616-1856;Curitiba;PR;80022-961;15/03/2025;3.500,00;Ativo
+1190;Sofia Ferreira;962.702.065-61;sofia.ferreira190@exemplo.com.br;(19) 95720-8364;Piracicaba;SP;13494-566;18/10/2024;2.100,00;Ativo
+1191;Sofia Barbosa;035.947.778-04;sofia.barbosa191@exemplo.com.br;(19) 97658-4331;Piracicaba;SP;13412-424;08/09/2024;8.000,00;Ativo
+1192;Felipe Ribeiro;471.679.386-96;felipe.ribeiro192@exemplo.com.br;(11) 97685-4918;São Paulo;SP;01033-962;24/08/2025;5.600,00;Ativo
+1193;João Vieira;755.166.959-02;joao.vieira193@exemplo.com.br;(19) 99819-9478;Piracicaba;SP;13467-164;05/09/2025;4.900,00;Ativo
+1194;Isabela Gomes;088.307.133-92;isabela.gomes194@exemplo.com.br;(19) 99229-8409;Piracicaba;SP;13440-118;27/01/2024;7.300,00;Ativo
+1195;Marcos Gomes;669.887.080-30;marcos.gomes195@exemplo.com.br;(21) 93887-8171;Rio de Janeiro;RJ;20040-608;19/11/2024;6.600,00;Ativo
+1196;Lucas Santos;572.676.268-15;lucas.santos196@exemplo.com.br;(19) 93181-6044;Piracicaba;SP;13432-948;04/03/2024;5.000,00;Ativo
+1197;Henrique Lima;949.851.282-52;henrique.lima197@exemplo.com.br;(19) 94369-2110;Campinas;SP;13041-745;23/09/2024;7.500,00;Ativo
+1198;Vitória Almeida;554.341.930-91;vitoria.almeida198@exemplo.com.br;(19) 96331-7860;Campinas;SP;13010-498;09/05/2024;3.900,00;Inativo
+1199;Thiago Martins;837.310.509-35;thiago.martins199@exemplo.com.br;(19) 95114-8497;Limeira;SP;13486-596;06/11/2024;5.500,00;Ativo
+1200;Ana Lima;809.499.702-80;ana.lima200@exemplo.com.br;(19) 91106-8888;Limeira;SP;13498-570;12/04/2025;6.300,00;Ativo
+1201;Felipe Vieira;818.168.755-89;felipe.vieira201@exemplo.com.br;(19) 94639-2599;Campinas;sp;13049-184;15/06/2025;5.100,00;Ativo
+1202;Paula Santos;334.684.640-70;paula.santos202@exemplo.com.br;(19) 93569-5028;Piracicaba;Sp;13422-991;06/07/2024;4.900,00;Ativo
+1203;Rafael Lima;066.467.995-12;rafael.lima203@exemplo.com.br;(19) 99734-5949;Campinas;SP;13080-323;30/05/2024;1.400,00;Ativo
+1204;Paula Ribeiro;961.905.448-27;paula.ribeiro204@exemplo.com.br;(11) 93981-7995;São Paulo;SP;01040-885;06/06/2025;5.100,00;Ativo
+1205;Eduarda Vieira;379.469.152-09;eduarda.vieira205@exemplo.com.br;(19) 94344-1502;Piracicaba;SP;13420-371;08/07/2025;4.600,00;Ativo
+1206;Larissa Santos;901.591.400-13;larissa.santos206@exemplo.com.br;(19) 98645-8827;Piracicaba;SP;13453-858;15/11/2024;3.900,00;Ativo
+1207;Rafael Pereira;295.712.898-50;rafael.pereira207@exemplo.com.br;(19) 97756-3381;Piracicaba;SP;13441-889;22/01/2025;2.500,00;Ativo
+1208;Eduarda Pereira;979.780.945-53;eduarda.pereira208@exemplo.com.br;(19) 93837-5195;Piracicaba;SP;13478-108;29/04/2024;2.700,00;Inativo
+1209;Natália Teixeira;164.512.092-95;natalia.teixeira209@exemplo.com.br;(11) 96886-6722;São Paulo;SP;01012-852;13/01/2024;3.400,00;Ativo
+1210;Isabela Lima;507.656.828-26;isabela.lima210@exemplo.com.br;(19) 99804-1188;Piracicaba;SP;13458-186;01/10/2024;3.100,00;Ativo
+1211;Vitória Oliveira;676.179.255-06;vitoria.oliveira211@exemplo.com.br;(19) 95811-6189;Piracicaba;SP;13468-268;04/07/2024;3.900,00;Inativo
+1212;Henrique Barbosa;012.260.915-80;henrique.barbosa212@exemplo.com.br;(11) 95081-5799;São Paulo;SP;01059-118;17/07/2024;2.900,00;Ativo
+1213;Larissa Dias;259.066.891-09;larissa.dias213@exemplo.com.br;(19) 93501-9834;Limeira;SP;13454-150;25/12/2024;7.600,00;Ativo
+1214;João Dias;450.613.659-41;joao.dias214@exemplo.com.br;(31) 98717-5544;Belo Horizonte;MG;30116-756;02/12/2024;6.800,00;Ativo
+1215;Felipe Teixeira;224.831.992-40;felipe.teixeira215@exemplo.com.br;(19) 95499-2321;Limeira;SP;13475-197;10/02/2024;3.200,00;Inativo
+1216;Carla Santos;722.991.795-69;carla.santos216@exemplo.com.br;(31) 92673-5807;Belo Horizonte;MG;30144-597;02/08/2025;2.300,00;Ativo
+1217;João Martins;353.907.416-33;joao.martins217@exemplo.com.br;(41) 99329-8926;Curitiba;PR;80027-497;16/05/2025;1.200,00;Ativo
+1218;Otávio Ferreira;200.730.666-21;otavio.ferreira218@exemplo.com.br;(19) 91843-2854;Piracicaba;SP;13437-474;02/08/2024;900,00;Ativo
+1219;Otávio Dias;719.782.963-12;otavio.dias219@exemplo.com.br;(19) 96897-8234;Limeira;SP;13437-645;25/05/2025;2.000,00;Ativo
+1220;Marcos Santos;059.724.413-81;marcos.santos220@exemplo.com.br;(19) 94011-2833;Piracicaba;SP;13429-673;13/06/2025;8.000,00;Ativo
+1221;Natália Barbosa;084.418.944-85;natalia.barbosa221@exemplo.com.br;(19) 97999-5670;Piracicaba;SP;13463-456;13/02/2025;4.900,00;Ativo
+1222;Vitória Martins;493.337.047-87;vitoria.martins222@exemplo.com.br;(41) 96656-3794;Curitiba;PR;80019-309;30/08/2024;700,00;Ativo
+1223;Bruno Nogueira;227.103.310-12;bruno.nogueira223@exemplo.com.br;(19) 95338-6095;Piracicaba;SP;13444-860;12/03/2024;4.500,00;Ativo
+1224;Carla Barbosa;485.596.607-04;carla.barbosa224@exemplo.com.br;(19) 94025-4106;Piracicaba;SP;13497-957;24/08/2025;1.800,00;Ativo
+1225;Henrique Pereira;647.350.604-72;henrique.pereira225@exemplo.com.br;(41) 99618-4842;Curitiba;PR;80073-510;02/07/2025;3.100,00;Ativo
+1226;Diego Dias;418.410.442-88;diego.dias226@exemplo.com.br;(19) 95438-6990;Piracicaba;SP;13428-163;23/04/2025;2.700,00;Ativo
+1227;Natália Cardoso;684.921.023-81;natalia.cardoso227@exemplo.com.br;(19) 96533-9744;Piracicaba;SP;13449-258;01/10/2024;6.400,00;Ativo
+1228;Diego Lima;759.369.171-34;diego.lima228@exemplo.com.br;(31) 95904-3009;Belo Horizonte;MG;30184-205;28/07/2024;1.300,00;Ativo
+1229;Natália Barbosa;230.777.904-32;natalia.barbosa229@exemplo.com.br;(19) 96061-4206;Piracicaba;SP;13420-401;28/07/2025;7.100,00;Ativo
+1230;Natália Oliveira;602.003.134-95;natalia.oliveira230@exemplo.com.br;(19) 93182-2305;Piracicaba;SP;13438-938;09/07/2024;4.200,00;Ativo
+1231;Diego Oliveira;585.866.169-66;diego.oliveira231@exemplo.com.br;(19) 97552-8315;Piracicaba;SP;13465-447;16/01/2024;7.200,00;Ativo
+1232;Eduarda Cardoso;377.702.741-33;eduarda.cardoso232@exemplo.com.br;(19) 91294-8523;Piracicaba;SP;13414-370;12/10/2025;2.400,00;Inativo
+1233;Bruno Pereira;922.558.909-33;bruno.pereira233@exemplo.com.br;(41) 91833-1706;Curitiba;PR;80061-565;15/08/2025;6.200,00;Ativo
+1234;Carla Dias;194.689.577-64;carla.dias234@exemplo.com.br;(11) 98264-7280;São Paulo;SP;01025-301;18/02/2025;4.300,00;Ativo
+1235;Lucas Martins;600.414.865-28;lucas.martins235@exemplo.com.br;(19) 94377-3897;Piracicaba;SP;13414-533;13/09/2024;7.700,00;Inativo
+1236;Henrique Lima;473.564.440-70;henrique.lima236@exemplo.com.br;(19) 93939-9204;Piracicaba;SP;13425-964;06/01/2025;3.500,00;Ativo
+1237;Eduarda Cardoso;161.246.109-30;eduarda.cardoso237@exemplo.com.br;(21) 91910-1639;Rio de Janeiro;RJ;20053-980;20/03/2024;7.300,00;Ativo
+1238;Carla Martins;609.271.861-87;carla.martins238@exemplo.com.br;(19) 99911-2364;Piracicaba;SP;13476-793;12/10/2025;1.000,00;Ativo
+1239;Larissa Ribeiro;802.622.517-10;larissa.ribeiro239@exemplo.com.br;(19) 91117-2880;Piracicaba;SP;13416-627;09/08/2024;5.900,00;Ativo
+1240;Natália Pereira;407.434.221-98;natalia.pereira240@exemplo.com.br;(19) 96629-9042;Limeira;SP;13432-845;17/03/2025;5.700,00;Inativo
+1241;Otávio Barbosa;352.527.347-98;otavio.barbosa241@exemplo.com.br;(19) 93379-8605;Piracicaba;SP;13462-165;13/07/2024;7.300,00;Ativo
+1242;Marcos Santos;147.191.381-36;marcos.santos242@exemplo.com.br;(19) 96595-1031;Campinas;SP;13052-646;01/08/2024;7.300,00;Ativo
+1243;Marcos Pereira;017.057.376-17;marcos.pereira243@exemplo.com.br;(19) 96991-8221;Piracicaba;SP;13429-402;13/09/2024;3.100,00;Ativo
+1244;Larissa Gomes;012.120.564-93;larissa.gomes244@exemplo.com.br;(21) 93226-7380;Rio de Janeiro;RJ;20042-475;01/07/2025;2.100,00;Ativo
+1245;Sofia Cardoso;889.781.940-01;sofia.cardoso245@exemplo.com.br;(19) 97923-4561;Piracicaba;SP;13465-146;18/06/2025;7.200,00;Inativo
+1246;Carla Pereira;575.665.572-70;carla.pereira246@exemplo.com.br;(19) 93670-6995;Limeira;SP;13464-261;02/02/2024;7.000,00;Ativo
+1247;Rafael Vieira;426.372.433-09;rafael.vieira247@exemplo.com.br;(11) 99043-4099;São Paulo;SP;01091-515;01/02/2025;1.300,00;Ativo
+1248;Eduarda Vieira;444.874.373-00;eduarda.vieira248@exemplo.com.br;(19) 94161-5496;Campinas;SP;13083-971;27/02/2024;700,00;Ativo
+1249;Gabriela Pereira;943.889.097-18;gabriela.pereira249@exemplo.com.br;(19) 92987-1773;Piracicaba;SP;13473-171;23/10/2024;4.400,00;Ativo
+1250;Eduarda Lima;303.712.078-94;eduarda.lima250@exemplo.com.br;(11) 92622-4362;São Paulo;SP;01097-857;17/04/2025;1.900,00;Ativo
+1250;Eduarda Lima;303.712.078-94;eduarda.lima250@exemplo.com.br;(11) 92622-4362;São Paulo;SP;01097-857;17/04/2025;1.900,00;Ativo
+1251;Natália Martins;951.148.805-86;natalia.martins251@exemplo.com.br;(19) 96087-7286;Piracicaba;SP;13469-175;10/05/2024;7.700,00;Inativo
+1252;Carla Dias;741.270.723-00;carla.dias252@exemplo.com.br;(19) 91784-4390;Piracicaba;SP;13446-737;30/06/2024;7.200,00;Ativo
+1253;Marcos Barbosa;588.613.771-81;marcos.barbosa253@exemplo.com.br;(19) 93309-4651;Piracicaba;SP;13485-945;19/08/2025;5.100,00;Ativo
+1254;Marcos Ferreira;725.046.953-30;marcos.ferreira254@exemplo.com.br;(19) 91411-6289;Piracicaba;SP;13435-548;26/06/2024;6.000,00;Ativo
+1255;Vitória Gomes;160.218.205-17;vitoria.gomes255@exemplo.com.br;(11) 99552-8719;São Paulo;SP;01032-701;28/08/2025;6.800,00;Ativo
+1256;Lucas Nogueira;482.338.017-71;lucas.nogueira256@exemplo.com.br;(19) 99632-2067;Piracicaba;SP;13463-294;19/06/2025;7.700,00;Ativo
+1257;Eduarda Oliveira;565.082.264-60;eduarda.oliveira257@exemplo.com.br;(19) 97339-5499;Campinas;SP;13080-948;11/10/2024;6.600,00;Ativo
+1258;Diego Lima;727.357.372-84;diego.lima258@exemplo.com.br;(11) 92067-3297;São Paulo;SP;01052-953;17/04/2024;6.400,00;Inativo
+1259;Carla Martins;322.092.391-76;carla.martins259@exemplo.com.br;(21) 92479-9337;Rio de Janeiro;RJ;20014-841;15/02/2024;7.700,00;Inativo
+1260;Lucas Oliveira;963.416.418-85;lucas.oliveira260@exemplo.com.br;(19) 96373-9304;Piracicaba;SP;13494-604;21/09/2024;3.300,00;Ativo
+1261;Larissa Martins;236.112.750-42;larissa.martins261@exemplo.com.br;(19) 96092-2175;Piracicaba;SP;13435-280;12/04/2025;2.800,00;Ativo
+1262;Isabela Oliveira;132.210.536-73;isabela.oliveira262@exemplo.com.br;(19) 94323-8281;Piracicaba;SP;13433-962;06/05/2024;1.400,00;Ativo
+1263;Paula Barbosa;977.566.445-49;paula.barbosa263@exemplo.com.br;(11) 92728-8658;São Paulo;SP;01013-743;02/03/2024;1.100,00;Ativo
+1264;Eduarda Teixeira;167.765.360-40;eduarda.teixeira264@exemplo.com.br;(31) 92251-5292;Belo Horizonte;MG;30192-641;01/12/2025;5.200,00;Inativo
+1265;Diego Lima;882.653.349-07;diego.lima265@exemplo.com.br;(19) 96464-6707;Piracicaba;SP;13419-411;11/08/2024;7.600,00;Ativo
+1266;Sofia Lima;543.664.893-25;sofia.lima266@exemplo.com.br;(31) 95356-8969;Belo Horizonte;MG;30150-157;19/05/2025;6.400,00;Ativo
+1267;Marcos Barbosa;957.115.829-17;marcos.barbosa267@exemplo.com.br;(11) 93048-7088;São Paulo;SP;01077-336;23/12/2024;4.100,00;Ativo
+1268;Natália Cardoso;551.037.359-89;natalia.cardoso268@exemplo.com.br;(41) 99194-2952;Curitiba;PR;80032-892;29/07/2024;3.800,00;Ativo
+1269;Carla Martins;635.719.809-99;carla.martins269@exemplo.com.br;(21) 99085-2807;Rio de Janeiro;RJ;20064-307;18/07/2025;4.300,00;Ativo
+1270;Paula Santos;756.655.705-08;paula.santos270@exemplo.com.br;(19) 94604-3271;Campinas;SP;13095-408;06/02/2025;2.000,00;Inativo
+1271;Paula Martins;522.727.370-72;paula.martins271@exemplo.com.br;(19) 94327-9008;Piracicaba;SP;13450-949;07/03/2024;3.200,00;Ativo
+1272;Otávio Lima;405.122.169-59;otavio.lima272@exemplo.com.br;(19) 92630-4174;Limeira;SP;13479-271;27/06/2025;7.900,00;Inativo
+1273;Thiago Lima;745.357.693-89;thiago.lima273@exemplo.com.br;(21) 96721-4580;Rio de Janeiro;RJ;20085-137;04/08/2025;3.100,00;Ativo
+1274;Bruno Dias;841.834.951-48;bruno.dias274@exemplo.com.br;(19) 95528-5583;Piracicaba;SP;13435-356;12/01/2025;6.600,00;Ativo
+1275;Paula Vieira;684.777.966-70;paula.vieira275@exemplo.com.br;(21) 97494-9702;Rio de Janeiro;RJ;20047-751;04/11/2024;8.000,00;Ativo
+1276;Carla Vieira;829.656.529-30;carla.vieira276@exemplo.com.br;(19) 95517-5659;Piracicaba;SP;13481-568;07/10/2025;5.900,00;Ativo
+1277;Rafael Pereira;539.900.664-20;rafael.pereira277@exemplo.com.br;(31) 92116-5724;Belo Horizonte;MG;30129-737;07/10/2025;7.800,00;Ativo
+1278;Isabela Teixeira;473.642.834-12;isabela.teixeira278@exemplo.com.br;(31) 98520-8787;Belo Horizonte;MG;30110-256;24/11/2024;900,00;Inativo
+1279;João Lima;917.476.318-09;joao.lima279@exemplo.com.br;(21) 97592-1402;Rio de Janeiro;RJ;20017-452;21/07/2024;5.400,00;Ativo
+1280;Carla Ferreira;485.464.581-46;carla.ferreira280@exemplo.com.br;(19) 98185-3390;Limeira;SP;13490-168;26/09/2025;6.100,00;Ativo
+1281;Sofia Lima;692.865.979-32;sofia.lima281@exemplo.com.br;(19) 92798-3678;Piracicaba;SP;13474-484;27/08/2024;6.000,00;Ativo
+1282;Marcos Santos;031.343.550-27;marcos.santos282@exemplo.com.br;(19) 95521-9117;Piracicaba;SP;13493-369;19/04/2025;7.100,00;Ativo
+1283;Marcos Martins;461.864.389-70;marcos.martins283@exemplo.com.br;(31) 99290-3054;Belo Horizonte;MG;30122-520;28/04/2024;1.200,00;Ativo
+1284;Carla Ferreira;235.135.663-28;carla.ferreira284@exemplo.com.br;(19) 93112-9558;Piracicaba;SP;13440-969;18/09/2024;7.000,00;Ativo
+1285;Natália Ribeiro;698.687.360-30;natalia.ribeiro285@exemplo.com.br;(19) 99748-6577;Piracicaba;SP;13499-655;25/11/2025;5.200,00;Ativo
+1286;Felipe Gomes;823.238.120-50;felipe.gomes286@exemplo.com.br;(11) 94571-7297;São Paulo;SP;01021-529;17/11/2025;5.700,00;Ativo
+1287;Larissa Martins;191.826.062-18;larissa.martins287@exemplo.com.br;(19) 92692-3316;Piracicaba;SP;13476-806;12/07/2025;7.200,00;Ativo
+1288;Paula Gomes;451.670.011-53;paula.gomes288@exemplo.com.br;(19) 94234-6796;Limeira;SP;13481-182;29/08/2025;7.600,00;Inativo
+1289;Natália Vieira;968.110.684-93;natalia.vieira289@exemplo.com.br;(19) 91208-9309;Limeira;SP;13499-274;31/05/2024;1.300,00;Ativo
+1290;Diego Ribeiro;810.552.632-84;diego.ribeiro290@exemplo.com.br;(19) 98119-9405;Piracicaba;SP;13497-288;17/09/2025;4.100,00;Inativo
+1291;Diego Gomes;629.141.956-48;diego.gomes291@exemplo.com.br;(11) 91916-3566;São Paulo;SP;01058-116;17/07/2024;7.900,00;Ativo
+1292;Lucas Santos;483.144.857-56;lucas.santos292@exemplo.com.br;(19) 98377-3019;Piracicaba;SP;13424-459;18/11/2025;7.400,00;Ativo
+1293;Ana Cardoso;063.082.018-04;ana.cardoso293@exemplo.com.br;(31) 91898-7910;Belo Horizonte;MG;30158-264;11/06/2025;3.100,00;Ativo
+1294;Otávio Pereira;831.618.820-16;otavio.pereira294@exemplo.com.br;(19) 92933-3624;Campinas;SP;13045-212;23/12/2024;5.100,00;Ativo
+1295;Vitória Dias;401.270.589-07;vitoria.dias295@exemplo.com.br;(11) 99941-9411;São Paulo;SP;01065-302;11/05/2025;6.700,00;Ativo
+1296;João Santos;396.189.703-45;joao.santos296@exemplo.com.br;(21) 99654-5962;Rio de Janeiro;RJ;20025-445;22/02/2025;6.800,00;Ativo
+1297;Thiago Ferreira;243.495.093-05;thiago.ferreira297@exemplo.com.br;(19) 92227-6783;Limeira;SP;13432-122;23/07/2024;6.100,00;Inativo
+1298;Sofia Oliveira;991.976.622-40;sofia.oliveira298@exemplo.com.br;(19) 93541-1358;Piracicaba;SP;13468-660;24/10/2024;6.400,00;Ativo
+1299;Otávio Ferreira;136.455.044-00;otavio.ferreira299@exemplo.com.br;(19) 98869-9016;Piracicaba;SP;13430-175;30/03/2024;3.800,00;Ativo
+1300;Larissa Oliveira;002.348.548-55;larissa.oliveira300@exemplo.com.br;(19) 99171-9322;Piracicaba;SP;13426-738;13/06/2024;1.500,00;Ativo
+1300;Natália Ribeiro;002.348.548-55;natalia.ribeiro301@exemplo.com.br;(19) 94929-8745;Piracicaba;SP;13495-424;04/01/2025;2.000,00;Ativo
+1302;Ana Vieira;349.059.799-00;ana.vieira302@exemplo.com.br;(21) 99029-3573;Rio de Janeiro;RJ;20031-263;09/12/2024;7.900,00;Inativo
+1303;Isabela Ferreira;780.031.708-00;isabela.ferreira303@exemplo.com.br;(11) 92745-3049;São Paulo;SP;01057-599;22/04/2025;4.800,00;Ativo
+1304;Carla Nogueira;236.349.016-91;carla.nogueira304@exemplo.com.br;(21) 97556-5437;Rio de Janeiro;RJ;20069-551;07/09/2024;5.600,00;Ativo
+1305;Sofia Almeida;973.570.494-34;sofia.almeida305@exemplo.com.br;(19) 96301-4220;Limeira;SP;13443-724;11/04/2025;5.800,00;Ativo
+1306;Paula Lima;675.919.031-95;paula.lima306@exemplo.com.br;(11) 95048-3123;São Paulo;SP;01066-889;04/04/2024;5.400,00;Ativo
+1307;Felipe Barbosa;832.217.756-95;felipe.barbosa307@exemplo.com.br;(19) 99096-1945;Piracicaba;SP;13484-383;01/07/2025;600,00;Ativo
+1308;Carla Lima;649.882.890-01;carla.lima308@exemplo.com.br;(41) 93608-8707;Curitiba;PR;80026-291;14/04/2025;3.200,00;Ativo
+1309;Lucas Nogueira;155.340.997-39;lucas.nogueira309@exemplo.com.br;(19) 94436-5628;Campinas;SP;13020-380;27/02/2024;4.500,00;Ativo
+1310;Isabela Ferreira;302.483.419-28;isabela.ferreira310@exemplo.com.br;(19) 95165-7606;Campinas;SP;13018-577;06/07/2024;5.400,00;Ativo
+1311;Natália Almeida;536.792.239-27;natalia.almeida311@exemplo.com.br;(19) 98550-2079;Piracicaba;SP;13444-285;19/05/2025;7.000,00;Ativo
+1312;Diego Santos;970.537.559-32;diego.santos312@exemplo.com.br;(11) 99334-6119;São Paulo;SP;01059-510;13/01/2025;5.100,00;Inativo
+1313;Ana Ribeiro;364.930.881-94;ana.ribeiro313@exemplo.com.br;(41) 95675-9342;Curitiba;PR;80091-794;01/08/2025;7.100,00;Ativo
+1314;Ana Pereira;900.953.809-57;ana.pereira314@exemplo.com.br;(31) 93380-6665;Belo Horizonte;MG;30145-242;03/10/2024;7.600,00;Ativo
+1315;Bruno Ribeiro;587.055.150-17;bruno.ribeiro315@exemplo.com.br;(41) 95831-7197;Curitiba;PR;80037-782;07/04/2025;1.800,00;Ativo
+1316;Larissa Barbosa;259.776.305-65;larissa.barbosa316@exemplo.com.br;(19) 99563-4362;Piracicaba;SP;13475-693;07/10/2024;1.400,00;Ativo
+1317;João Santos;341.778.660-67;joao.santos317@exemplo.com.br;(19) 93482-4504;Piracicaba;SP;13430-136;21/09/2024;3.000,00;Ativo
+1318;João Vieira;555.582.921-30;joao.vieira318@exemplo.com.br;(19) 97350-2042;Piracicaba;SP;13438-639;11/06/2024;5.800,00;Ativo
+1319;Eduarda Pereira;396.151.436-42;eduarda.pereira319@exemplo.com.br;(19) 95648-2876;Limeira;SP;13476-811;05/07/2024;6.800,00;Ativo
+1320;Larissa Vieira;157.356.257-21;larissa.vieira320@exemplo.com.br;(19) 98807-5045;Piracicaba;SP;13481-644;03/11/2025;1.700,00;Ativo
+1321;Otávio Ribeiro;443.059.851-79;otavio.ribeiro321@exemplo.com.br;(19) 92244-1310;Piracicaba;SP;13472-912;03/02/2024;2.700,00;Inativo
+1322;Natália Almeida;098.739.182-80;natalia.almeida322@exemplo.com.br;(19) 91047-8738;Piracicaba;SP;13417-235;08/04/2025;1.200,00;Ativo
+1323;Rafael Ribeiro;147.774.249-28;rafael.ribeiro323@exemplo.com.br;(19) 91098-6345;Piracicaba;SP;13435-634;04/07/2025;2.500,00;Ativo
+1324;Thiago Martins;633.704.052-02;thiago.martins324@exemplo.com.br;(19) 93479-3305;Campinas;SP;13014-531;02/06/2025;8.000,00;Ativo
+1325;Felipe Pereira;533.757.857-04;felipe.pereira325@exemplo.com.br;(19) 96505-7347;Campinas;SP;13023-509;21/01/2024;5.600,00;Ativo
+1326;Thiago Martins;402.010.959-12;thiago.martins326@exemplo.com.br;(21) 92350-3100;Rio de Janeiro;RJ;20013-544;15/06/2025;4.200,00;Ativo
+1327;Sofia Gomes;378.611.690-30;sofia.gomes327@exemplo.com.br;(19) 94103-8752;Piracicaba;SP;13490-937;05/07/2025;3.500,00;Ativo
+1328;Otávio Ribeiro;547.031.352-21;otavio.ribeiro328@exemplo.com.br;(11) 93343-7929;São Paulo;SP;01012-576;08/08/2025;7.200,00;Ativo
+1329;Vitória Nogueira;622.488.090-50;vitoria.nogueira329@exemplo.com.br;(19) 92690-6752;Piracicaba;SP;13443-516;27/03/2024;3.900,00;Ativo
+1330;Otávio Teixeira; Jr.;257.607.811-70;otavio.teixeira330@exemplo.com.br;(21) 96504-2973;Rio de Janeiro;RJ;20090-907;16/08/2024;4.900,00;Ativo
+1331;Natália Barbosa;252.176.896-09;natalia.barbosa331@exemplo.com.br;(19) 91323-2249;Piracicaba;SP;13420-930;18/03/2025;1.700,00;Inativo
+1332;Natália Almeida;472.365.630-80;natalia.almeida332@exemplo.com.br;(19) 95296-9121;Campinas;SP;13087-946;19/10/2025;5.300,00;Ativo
+1333;Rafael Pereira;387.621.687-70;rafael.pereira333@exemplo.com.br;(19) 94145-7401;Limeira;SP;13410-664;10/10/2024;7.200,00;Ativo
+1334;Lucas Santos;699.626.190-25;lucas.santos334@exemplo.com.br;(19) 97522-1040;Piracicaba;SP;13416-175;29/06/2024;5.900,00;Ativo
+1335;Henrique Dias;411.103.336-92;henrique.dias335@exemplo.com.br;(19) 99270-3596;Piracicaba;SP;13458-988;28/12/2024;800,00;Ativo
+1336;Marcos Ferreira;919.358.162-92;marcos.ferreira336@exemplo.com.br;(19) 98648-5098;Piracicaba;SP;13438-728;18/04/2024;3.600,00;Ativo
+1337;Thiago Santos;061.310.271-10;thiago.santos337@exemplo.com.br;(19) 98703-3546;Piracicaba;SP;13472-986;26/01/2024;3.100,00;Inativo
+1338;Rafael Teixeira;951.811.775-65;rafael.teixeira338@exemplo.com.br;(11) 94185-4949;São Paulo;SP;01094-451;17/10/2024;6.400,00;Ativo
+1339;Vitória Dias;066.225.490-28;vitoria.dias339@exemplo.com.br;(31) 95089-3394;Belo Horizonte;MG;30158-982;28/11/2025;4.900,00;Ativo
+1340;Felipe Santos;300.968.261-18;felipe.santos340@exemplo.com.br;(41) 94198-7736;Curitiba;PR;80096-372;17/03/2024;6.300,00;Ativo
+1341;Henrique Lima;231.369.827-03;henrique.lima341@exemplo.com.br;(19) 96590-1595;Piracicaba;SP;13451-939;10/03/2025;3.000,00;Ativo
+1342;Paula Gomes;339.490.619-83;paula.gomes342@exemplo.com.br;(19) 98312-1039;Limeira;SP;13430-648;20/12/2024;1.700,00;Ativo
+1343;Vitória Vieira;941.174.664-02;vitoria.vieira343@exemplo.com.br;(19) 93924-6363;Piracicaba;SP;13449-680;20/07/2025;2.600,00;Ativo
+1344;Carla Vieira;033.550.930-41;carla.vieira344@exemplo.com.br;(21) 95091-5110;Rio de Janeiro;RJ;20014-558;07/01/2025;4.500,00;Ativo
+1345;Ana Santos;350.990.382-04;ana.santos345@exemplo.com.br;(19) 97701-5999;Piracicaba;SP;13431-309;04/11/2025;1.700,00;Ativo
+1346;Henrique Gomes;520.703.780-39;henrique.gomes346@exemplo.com.br;(11) 91906-7216;São Paulo;SP;01021-252;21/07/2024;2.300,00;Ativo
+1347;Larissa Gomes;592.136.095-31;larissa.gomes347@exemplo.com.br;(41) 93166-3401;Curitiba;PR;80014-604;08/11/2025;4.200,00;Ativo
+1348;Gabriela Vieira;765.051.715-25;gabriela.vieira348@exemplo.com.br;(19) 91998-2641;Piracicaba;SP;13414-666;19/11/2025;600,00;Ativo
+1349;Otávio Almeida;109.475.403-00;otavio.almeida349@exemplo.com.br;(19) 98631-4236;Piracicaba;SP;13495-147;16/08/2025;6.400,00;Ativo
+1350;Henrique Oliveira;494.982.350-74;henrique.oliveira350@exemplo.com.br;(19) 92001-8442;Campinas;SP;13098-645;20/04/2025;5.800,00;Ativo
+1351;Eduarda Ribeiro;339.413.944-87;eduarda.ribeiro351@exemplo.com.br;(41) 95218-6357;Curitiba;PR;80051-636;19/06/2024;6.300,00;Ativo
+1352;Marcos Vieira;206.675.702-09;marcos.vieira352@exemplo.com.br;(19) 92683-6436;Piracicaba;SP;13463-752;28/09/2025;4.800,00;Inativo
+1353;Carla Dias;883.255.745-26;carla.dias353@exemplo.com.br;(19) 98810-9507;Piracicaba;SP;13449-108;12/01/2024;2.900,00;Ativo
+1354;Larissa Pereira;586.310.413-94;larissa.pereira354@exemplo.com.br;(19) 91045-4943;Piracicaba;SP;13440-172;22/07/2024;1.900,00;Ativo
+1355;Isabela Gomes;180.252.963-26;isabela.gomes355@exemplo.com.br;(19) 98398-3744;Piracicaba;SP;13451-670;28/02/2025;2.400,00;Ativo
+1356;Carla Teixeira;585.341.990-00;carla.teixeira356@exemplo.com.br;(31) 94569-2376;Belo Horizonte;MG;30187-944;13/06/2025;7.400,00;Inativo
+1357;Henrique Nogueira;914.498.378-67;henrique.nogueira357@exemplo.com.br;(19) 94053-8961;Campinas;SP;13082-450;01/09/2024;7.500,00;Ativo
+1358;Felipe Martins;719.159.952-99;felipe.martins358@exemplo.com.br;(19) 91744-1859;Limeira;SP;13427-192;29/10/2024;6.600,00;Ativo
+1359;Felipe Vieira;685.235.027-42;felipe.vieira359@exemplo.com.br;(21) 97282-6061;Rio de Janeiro;RJ;20046-683;01/05/2025;2.100,00;Ativo
+1360;Lucas Ribeiro;310.282.477-37;lucas.ribeiro360@exemplo.com.br;(11) 95229-5845;São Paulo;SP;01091-697;02/04/2025;2.200,00;Ativo
+1361;Larissa Martins;922.196.936-35;larissa.martins361@exemplo.com.br;(19) 95920-7370;Piracicaba;SP;13430-469;22/03/2025;6.200,00;Ativo
+1362;João Gomes;233.076.745-52;joao.gomes362@exemplo.com.br;(21) 93591-9770;Rio de Janeiro;RJ;20098-930;03/09/2025;6.600,00;Inativo
+1363;Sofia Ferreira;208.732.413-12;sofia.ferreira363@exemplo.com.br;(21) 97932-5261;Rio de Janeiro;RJ;20076-561;16/09/2024;7.400,00;Ativo
+1364;Isabela Barbosa;372.533.918-02;isabela.barbosa364@exemplo.com.br;(19) 99288-4151;Piracicaba;SP;13432-755;08/07/2024;6.000,00;Ativo
+1365;Felipe Barbosa;216.960.687-46;felipe.barbosa365@exemplo.com.br;(19) 97156-8092;Piracicaba;SP;13499-146;03/11/2025;1.000,00;Ativo
+1366;Rafael Cardoso;575.098.494-03;rafael.cardoso366@exemplo.com.br;(19) 91186-3773;Piracicaba;SP;13412-498;14/12/2024;2.600,00;Ativo
+1367;Eduarda Almeida;488.518.533-55;eduarda.almeida367@exemplo.com.br;(19) 93073-1264;Piracicaba;SP;13426-674;02/02/2025;5.300,00;Ativo
+1368;Carla Martins;375.092.920-34;carla.martins368@exemplo.com.br;(11) 97766-7878;São Paulo;SP;01091-664;27/09/2025;500,00;Ativo
+1369;Vitória Barbosa;697.951.021-50;vitoria.barbosa369@exemplo.com.br;(19) 91570-3101;Piracicaba;SP;13421-277;05/05/2024;7.600,00;Ativo
+1370;Carla Santos;127.905.820-09;carla.santos370@exemplo.com.br;(19) 93716-2439;Campinas;SP;13048-721;17/02/2024;2.700,00;Ativo
+1371;Sofia Teixeira;402.286.203-33;sofia.teixeira371@exemplo.com.br;(19) 91075-9440;Piracicaba;SP;13427-753;14/08/2025;1.800,00;Inativo
+1372;Natália Dias;790.919.592-31;natalia.dias372@exemplo.com.br;(21) 94180-4344;Rio de Janeiro;RJ;20052-313;29/10/2025;6.500,00;Ativo
+1373;Natália Dias;128.944.187-10;natalia.dias373@exemplo.com.br;(19) 95762-1707;Piracicaba;SP;13484-480;30/08/2024;500,00;Ativo
+1374;Gabriela Oliveira;225.095.581-61;gabriela.oliveira374@exemplo.com.br;(41) 91103-7810;Curitiba;PR;80072-211;11/04/2024;2.000,00;Ativo
+1375;Rafael Pereira;923.257.261-34;rafael.pereira375@exemplo.com.br;(19) 99427-1114;Piracicaba;SP;13431-623;07/01/2024;1.700,00;Ativo
+1376;Paula Gomes;389.428.013-15;paula.gomes376@exemplo.com.br;(19) 96425-2004;Piracicaba;SP;13486-193;16/04/2025;1.500,00;Ativo
+1377;Lucas Cardoso;372.639.642-01;lucas.cardoso377@exemplo.com.br;(11) 99889-6210;São Paulo;SP;01093-855;25/06/2024;7.700,00;Ativo
+1378;Bruno Nogueira;719.888.219-67;bruno.nogueira378@exemplo.com.br;(19) 98852-7162;Piracicaba;SP;13445-156;05/11/2024;3.600,00;Ativo
+1379;Thiago Vieira;669.696.709-53;thiago.vieira379@exemplo.com.br;(19) 91265-8237;Piracicaba;SP;13474-504;26/11/2024;1.600,00;Ativo
+1380;Vitória Pereira;378.145.409-68;vitoria.pereira380@exemplo.com.br;(19) 98610-6603;Piracicaba;SP;13479-348;07/02/2025;2.800,00;Ativo
+1381;Isabela Barbosa;961.074.638-10;isabela.barbosa381@exemplo.com.br;(31) 96313-4912;Belo Horizonte;MG;30123-962;02/09/2024;3.200,00;Ativo
+1382;Marcos Teixeira;513.459.504-62;marcos.teixeira382@exemplo.com.br;(21) 96040-3650;Rio de Janeiro;RJ;20020-960;11/07/2025;1.400,00;Inativo
+1383;Larissa Ferreira;147.362.094-53;larissa.ferreira383@exemplo.com.br;(19) 91179-6807;Piracicaba;SP;13495-988;13/05/2025;2.100,00;Ativo
+1384;Bruno Cardoso;391.115.715-00;bruno.cardoso384@exemplo.com.br;(31) 93847-5657;Belo Horizonte;MG;30179-385;05/08/2024;6.800,00;Ativo
+1385;Gabriela Vieira;327.802.110-08;gabriela.vieira385@exemplo.com.br;(19) 92085-3980;Piracicaba;SP;13448-320;24/05/2024;5.700,00;Ativo
+1386;Sofia Cardoso;005.293.043-25;sofia.cardoso386@exemplo.com.br;(11) 93369-3251;São Paulo;SP;01074-592;06/02/2025;4.100,00;Inativo
+1387;Henrique Ribeiro;654.365.532-14;henrique.ribeiro387@exemplo.com.br;(19) 99014-5109;Piracicaba;SP;13446-642;17/05/2024;6.700,00;Inativo
+1388;Rafael Lima;929.244.793-98;rafael.lima388@exemplo.com.br;(19) 98981-1401;Campinas;SP;13093-286;22/08/2024;700,00;Inativo
+1389;Larissa Dias;070.773.668-47;larissa.dias389@exemplo.com.br;(19) 96857-4039;Piracicaba;SP;13432-956;17/09/2025;7.100,00;Ativo
+1390;Eduarda Cardoso;008.086.966-10;eduarda.cardoso390@exemplo.com.br;(41) 99231-9718;Curitiba;PR;80056-773;12/05/2024;4.900,00;Ativo
+1391;Henrique Ferreira;325.345.826-15;henrique.ferreira391@exemplo.com.br;(41) 99021-8783;Curitiba;PR;80089-462;06/11/2024;1.600,00;Ativo
+1392;Diego Dias;068.123.285-45;diego.dias392@exemplo.com.br;(21) 97505-8234;Rio de Janeiro;RJ;20018-825;28/06/2025;5.500,00;Ativo
+1393;Marcos Ferreira;897.371.716-24;marcos.ferreira393@exemplo.com.br;(19) 96441-6887;Limeira;SP;13415-608;20/06/2024;7.000,00;Ativo
+1394;Lucas Pereira;716.012.215-17;lucas.pereira394@exemplo.com.br;(11) 91266-4893;São Paulo;SP;01060-751;03/09/2025;3.100,00;Ativo
+1395;Vitória Ferreira;865.475.143-66;vitoria.ferreira395@exemplo.com.br;(19) 94023-9900;Piracicaba;SP;13498-667;30/07/2025;700,00;Ativo
+1396;Ana Barbosa;331.870.953-05;ana.barbosa396@exemplo.com.br;(19) 97755-5848;Piracicaba;SP;13492-284;26/06/2025;1.700,00;Ativo
+1397;Felipe Barbosa;153.435.186-80;felipe.barbosa397@exemplo.com.br;(19) 97136-4270;Piracicaba;SP;13492-691;25/02/2024;6.200,00;Ativo
+1398;Diego Teixeira;243.032.256-06;diego.teixeira398@exemplo.com.br;(19) 97220-1001;Limeira;SP;13464-208;29/05/2025;3.300,00;Ativo
+1399;Vitória Lima;000.040.371-70;vitoria.lima399@exemplo.com.br;(19) 94327-3986;Piracicaba;SP;13418-327;05/03/2025;3.700,00;Ativo
+1400;Carla Cardoso;441.306.624-30;carla.cardoso400@exemplo.com.br;(21) 96537-2019;Rio de Janeiro;RJ;20092-311;31/08/2024;5.300,00;Inativo
+1401;Felipe Ribeiro;290.732.302-41;felipe.ribeiro401@exemplo.com.br;(19) 94960-2881;Piracicaba;SP;13441-747;27/01/2024;5.500,00;Inativo
+1402;Sofia Santos;404.260.653-95;sofia.santos402@exemplo.com.br;(19) 95191-2573;Campinas;SP;13035-108;18/04/2025;2.600,00;Ativo
+1403;Bruno Lima;686.043.803-70;bruno.lima403@exemplo.com.br;(19) 98903-6719;Piracicaba;SP;13494-772;19/08/2025;5.600,00;Ativo
+1404;Marcos Cardoso;029.578.315-03;marcos.cardoso404@exemplo.com.br;(19) 91065-3138;Piracicaba;SP;13447-913;22/05/2024;3.300,00;Ativo
+1405;Carla Teixeira;323.488.476-55;carla.teixeira405@exemplo.com.br;(19) 95725-6242;Piracicaba;SP;13411-211;21/09/2025;7.500,00;Ativo
+1406;Vitória Cardoso;466.410.999-70;vitoria.cardoso406@exemplo.com.br;(31) 98600-1636;Belo Horizonte;MG;30184-109;11/04/2024;1.200,00;Ativo
+1407;Marcos Gomes;889.198.671-27;marcos.gomes407@exemplo.com.br;(31) 91430-7270;Belo Horizonte;MG;30116-709;29/03/2025;5.500,00;Ativo
+1408;João Ribeiro;906.508.325-15;joao.ribeiro408@exemplo.com.br;(19) 98036-7177;Piracicaba;SP;13498-725;15/10/2025;4.200,00;Ativo
+1409;Paula Dias;104.802.305-28;paula.dias409@exemplo.com.br;(19) 92896-5520;Piracicaba;SP;13433-272;02/05/2025;900,00;Ativo
+1410;Otávio Pereira;502.593.457-50;otavio.pereira410@exemplo.com.br;(19) 99126-5045;Piracicaba;SP;13461-954;09/07/2024;800,00;Inativo
+1411;Bruno Santos;313.541.123-00;bruno.santos411@exemplo.com.br;(19) 95367-6938;Piracicaba;SP;13422-299;21/05/2025;5.900,00;Ativo
+1412;Diego Cardoso;490.613.325-83;diego.cardoso412@exemplo.com.br;(19) 91679-3712;Piracicaba;SP;13483-634;13/06/2024;7.300,00;Ativo
+1413;Eduarda Dias;837.300.154-94;eduarda.dias413@exemplo.com.br;(19) 98134-2188;Piracicaba;SP;13445-403;21/12/2024;7.000,00;Ativo
+1414;Ana Ribeiro;501.942.612-12;ana.ribeiro414@exemplo.com.br;(41) 96708-8796;Curitiba;PR;80066-433;12/08/2025;6.700,00;Inativo
+1415;Henrique Dias;441.437.861-33;henrique.dias415@exemplo.com.br;(19) 92214-7184;Piracicaba;SP;13435-393;17/02/2024;5.800,00;Ativo
+1416;Felipe Ribeiro;753.213.822-47;felipe.ribeiro416@exemplo.com.br;(19) 96263-6928;Campinas;SP;13080-805;01/07/2024;3.200,00;Ativo
+1417;Ana Oliveira;232.273.903-02;ana.oliveira417@exemplo.com.br;(19) 93590-4738;Piracicaba;SP;13462-311;31/07/2024;4.200,00;Ativo
+1418;Carla Lima;946.867.385-55;carla.lima418@exemplo.com.br;(19) 97818-6597;Piracicaba;SP;13486-770;02/08/2025;4.500,00;Ativo
+1419;Larissa Oliveira;089.916.741-19;larissa.oliveira419@exemplo.com.br;(11) 95746-5601;São Paulo;SP;01049-379;30/06/2025;4.200,00;Ativo
+1420;Carla Teixeira;096.145.085-15;carla.teixeira420@exemplo.com.br;(19) 92916-9562;Piracicaba;SP;13496-294;07/03/2025;6.500,00;Inativo
